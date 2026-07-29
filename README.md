@@ -1,28 +1,30 @@
-# Covid-19 case analysis
+# COVID-19 Case Analysis
 
-This is our final project fro Stat 184, where we will be demonstrating the skills we have learned in this course by analysing a datset which we have chosen to eb the Covid-19 dataset provided by the new york times.
+Team final project for STAT 184, analysing the COVID-19 case and death dataset published by *The New York Times*. The goal is to practise a full data-science workflow in R: sourcing raw public data, reshaping it into tidy form, visualising it, and drawing conclusions we can defend.
 
-## Overview
+**Status:** scaffolding stage. This repository currently holds the project setup (linting rules and citation styles) and the assignment brief. The R Markdown analysis has not been committed yet.
 
-Expand on those introductory sentences with a brief but informative description of your project's purpose and goals. This section should help visitors decide whether they should dig deeper into your repo/project.
+## Questions we set out to answer
 
-### Interesting Insight (Optional)
+How did the shape of the case curve differ between states, and how closely did death counts track cases over time? Which counties saw the sharpest per-capita spikes, and when? And do rolling averages tell a materially different story than raw daily counts?
 
-This is optional but highly recommended. You'll include one interesting insight from your project as part of the README. This insight is most effective when you include a visual. Keep in mind that this visual must be included as an image file (e.g., JPG, PNG, etc.). You can export plots created with `{ggplot2}` by using the function `ggsave`.
+## Data source
 
-## Data Sources and Acknowledgements
+All data comes from the [NYT COVID-19 data repository](https://github.com/nytimes/covid-19-data), which publishes cumulative case and death counts at the US, state, and county level. The dataset is released by The New York Times under its own terms; we use it here for coursework only and claim no ownership of it.
 
-Be sure to list where you got any data used within the project. Be sure to acknowledge any one whose work or elements you're drawing upon.
+## Repository structure
 
-## Current Plan
+| Path | Purpose |
+| --- | --- |
+| `Project_Guidelines.md` | The assignment brief and grading criteria |
+| `.lintr` | Lint configuration enforcing a consistent R style |
+| `apa7.csl`, `MLA9.csl` | Citation style definitions for the written report |
+| `README.md` | This file |
 
-Provide some information about what you intend to doe with the project. You can additionally refer the visitor to your detailed plan document.
+## Tooling
 
-## Repo Structure
-
-Use this section to explain the structure of your repo. This should help visitors quickly figure out where they should look to find certain elements. Further, you can use this space to highlight and briefly explain important/key files in the repo.
-
+R, R Markdown, and the tidyverse (`dplyr`, `tidyr`, `ggplot2`, `readr`).
 
 ## Authors
 
-Give information about who are the authors of the project and how people can get in touch if they have questions.
+Naman, Riya, and Aditi. Open an issue on this repository with any questions about the project.

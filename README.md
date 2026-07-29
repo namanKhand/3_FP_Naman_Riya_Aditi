@@ -2,7 +2,7 @@
 
 Team final project for STAT 184, analysing the COVID-19 case and death dataset published by *The New York Times*. The goal is to practise a full data-science workflow in R: sourcing raw public data, reshaping it into tidy form, visualising it, and drawing conclusions we can defend.
 
-**Status:** scaffolding stage. This repository currently holds the project setup (linting rules and citation styles) and the assignment brief. The R Markdown analysis has not been committed yet.
+**Where the finished work lives:** this repository holds the project scaffolding. The completed analysis, including the rendered report (`FP_QMD.pdf`), the Quarto source, the bibliography, and the `us-states.csv` extract, was submitted to the course organisation at [Stat184-Fall2025/3_FP_Naman_Riya_Aditi](https://github.com/Stat184-Fall2025/3_FP_Naman_Riya_Aditi).
 
 ## Questions we set out to answer
 
